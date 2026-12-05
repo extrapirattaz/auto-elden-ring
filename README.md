@@ -73,6 +73,18 @@ The application has no network access, no telemetry and no account.
 - `legacy/6.x` keeps the last version with the Gothic and Windows XP styles, for anyone who
   preferred them.
 
+## Status and known limits
+
+Current version: **7.0.0**.
+
+- Windows only.
+- Reading mode can clip a few short button labels, because button widths are fixed.
+- Some translations use generic plural forms, such as "level(s)"; the non-English translations have not been reviewed by
+  native speakers.
+- The cost tables are the supplied data; individual entries have not been checked in-game.
+- Farming projections are estimates, not guarantees.
+- The application does not read live game memory or progress that the game has not saved.
+
 ## Documentation
 
 - [Full project overview](docs/PROJECT.md) · [Présentation complète (français)](docs/PROJECT.fr.md)
